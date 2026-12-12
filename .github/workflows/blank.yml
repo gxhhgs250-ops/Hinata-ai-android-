@@ -1,4 +1,4 @@
-
+ 
 name: Android Build
 on:
 push:
@@ -17,3 +17,4 @@ distribution: 'temurin'
 run: chmod +x gradlew
 - name: Build with Gradle
 run: ./gradlew assembleRelease
+
